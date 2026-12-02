@@ -1,0 +1,21 @@
+# VRAM-Serial Video Distiller Configuration Example
+# Copy to config.yaml or override any setting via environment variables / .env.
+
+owner: creator
+source: local-gpu
+
+paths:
+  video_root: ./input_videos
+  output_dir: ./output
+  sync_mirror_dir: ./output_sync
+
+models:
+  whisper_model: auto        # auto | large-v3 | medium | small
+  whisper_device: cuda       # cuda | cpu
+  whisper_compute: float16   # float16 | int8_float16 | int8
+  whisper_lang: zh
+
+routing:
+  density_content: 1.5       # >= chars/sec -> Track A (speech-heavy knowledge)
+  density_visual: 0.5        # <  chars/sec -> Track B (visual-first aesthetic)
+  min_speech_chars: 30       # below this threshold -> visual or hybrid

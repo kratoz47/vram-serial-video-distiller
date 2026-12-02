@@ -1,0 +1,31 @@
+{
+  "style_id": "minimalist-editorial-daylight",
+  "display_name": "Minimalist Editorial Daylight",
+  "core_identity": "Clean architectural minimalism bathed in diffused morning daylight, emphasizing negative space, warm limestone textures, and restrained typography-ready framing.",
+  "lighting_and_palette": {
+    "primary_colors": ["warm limestone", "matte charcoal", "muted sage"],
+    "color_temperature_k": "5200K-5600K",
+    "contrast": "medium-low with soft shadow roll-off",
+    "light_source": "diffused window sidelight with subtle bounce fill"
+  },
+  "camera_and_pacing": {
+    "preferred_shots": ["medium wide", "architectural close-up"],
+    "camera_motion": "slow linear dolly-in or locked tripod frame",
+    "clip_duration_sec": "4-6s"
+  },
+  "global_prompt_suffix": "minimalist architectural interior, diffused morning daylight, warm limestone and matte charcoal palette, soft natural shadows, restrained composition, subtle film grain, editorial photography, 35mm lens",
+  "negative_constraints": [
+    "neon glow",
+    "oversaturated colors",
+    "cluttered background",
+    "harsh direct flash",
+    "fast motion blur",
+    "cartoonish rendering"
+  ],
+  "sample_atomic_shot": {
+    "source_file": "sample_architectural_reel.mp4",
+    "aspect_ratio": "16:9",
+    "motion_intensity": "Slow Push",
+    "prompt": "A serene minimalist concrete and warm limestone gallery space in early morning diffused daylight, long soft window shadows stretching across a matte floor, a single sculptural ceramic vessel on a low pedestal, camera slowly pushing forward on a stabilized dolly, 35mm editorial film look, restrained contrast, high tactile detail."
+  }
+}
